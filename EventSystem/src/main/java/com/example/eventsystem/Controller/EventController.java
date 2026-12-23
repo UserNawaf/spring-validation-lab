@@ -54,7 +54,7 @@ public class EventController
         return ResponseEntity.status(200).body(new ApiResponse("Event updated successfully"));
     }
 
-
+// edir
     @DeleteMapping("/delete/{index}")
 
     public ApiResponse deleteEvent(@PathVariable int index)
@@ -62,7 +62,7 @@ public class EventController
         ee.remove(index);
         return new ApiResponse("Event deleted successfully");
     }
-
+// edir
 
     @PutMapping("/capacity/{id}/{capacity}")
 
@@ -78,7 +78,7 @@ public class EventController
         }
         return new ApiResponse("not found");
     }
-
+    // edit
 
     @GetMapping("/search/{id}")
 
